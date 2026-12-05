@@ -1,1 +1,108 @@
-hello
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prime Plots & Properties | Verified Real Estate</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+    body { background: #f4f6f9; color: #1e293b; line-height: 1.6; }
+    header { background: #0f172a; color: #fff; padding: 24px 16px; text-align: center; }
+    header h1 { font-size: 1.8rem; margin-bottom: 6px; }
+    header p { color: #94a3b8; font-size: 0.95rem; }
+    .container { max-width: 960px; margin: 24px auto; padding: 0 16px; }
+    .card { background: #fff; border-radius: 12px; box-shadow: 0 4px 14px rgba(0,0,0,0.06); overflow: hidden; margin-bottom: 28px; }
+    .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: #e2e8f0; }
+    .gallery img { width: 100%; height: 220px; object-fit: cover; display: block; }
+    .content { padding: 20px; }
+    .badge { display: inline-block; background: #dcfce7; color: #166534; font-weight: 600; font-size: 0.8rem; padding: 4px 10px; border-radius: 20px; margin-bottom: 8px; }
+    .title-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .title-row h2 { font-size: 1.4rem; }
+    .price { font-size: 1.3rem; font-weight: 700; color: #0284c7; }
+    .specs { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; background: #f8fafc; padding: 12px; border-radius: 8px; margin-bottom: 18px; font-size: 0.9rem; }
+    .pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+    .pros { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 12px; border-radius: 6px; }
+    .cons { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px; border-radius: 6px; }
+    .pros h4 { color: #166534; margin-bottom: 6px; }
+    .cons h4 { color: #991b1b; margin-bottom: 6px; }
+    .pros ul, .cons ul { padding-left: 18px; font-size: 0.9rem; }
+    .model-box { background: #f1f5f9; border: 2px dashed #94a3b8; border-radius: 8px; padding: 16px; text-align: center; margin-bottom: 18px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { flex: 1; min-width: 180px; text-align: center; padding: 12px 16px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+    .btn-pdf { background: #0f172a; color: #fff; }
+    .btn-wa { background: #16a34a; color: #fff; }
+    footer { text-align: center; padding: 20px; color: #64748b; font-size: 0.85rem; }
+    @media (max-width: 600px) { .gallery, .pros-cons { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Prime Plots & Properties</h1>
+    <p>Verified Land & Homes • Honest Pros & Cons • 3D Layouts • Free PDF Brochures</p>
+  </header>
+
+  <div class="container">
+    <!-- Sample Property Card -->
+    <div class="card">
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80" alt="Plot Front View">
+        <img src="https://images.unsplash.com/photo-1513584684374-8bab748fbf90?auto=format&fit=crop&w=900&q=80" alt="Approach Road View">
+      </div>
+
+      <div class="content">
+        <span class="badge">✓ Direct Owner • Registry Clear</span>
+        <div class="title-row">
+          <h2>1,800 Sq. Ft. Residential Plot (30 × 60 ft)</h2>
+          <div class="price">₹27,00,000</div>
+        </div>
+
+        <div class="specs">
+          <div><strong>Facing:</strong> East Facing</div>
+          <div><strong>Road Width:</strong> 25 Feet Paved</div>
+          <div><strong>Status:</strong> Dakhil-Kharij Done</div>
+          <div><strong>Type:</strong> Freehold Residential</div>
+        </div>
+
+        <!-- Honest Pros & Cons -->
+        <div class="pros-cons">
+          <div class="pros">
+            <h4>✓ Pros (Advantages)</h4>
+            <ul>
+              <li>25 ft wide RCC road directly in front</li>
+              <li>Electricity poles & water line already available</li>
+              <li>400m from main highway & school</li>
+            </ul>
+          </div>
+          <div class="cons">
+            <h4>✕ Cons (Points to Note)</h4>
+            <ul>
+              <li>Approx. 1.5 ft soil filling needed before construction</li>
+              <li>Nearest grocery market is 800m away</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 3D Model Viewer Section -->
+        <div class="model-box">
+          <strong>3D House & Plot Layout Preview</strong>
+          <p style="font-size: 0.85rem; color: #475569; margin-top: 4px;">
+            (Replace this box with your Floorplanner / Planner 5D 3D embed code)
+          </p>
+        </div>
+
+        <!-- PDF & WhatsApp Buttons -->
+        <div class="actions">
+          <a href="#" class="btn btn-pdf">📄 Download Free PDF Brochure</a>
+          <a href="https://wa.me/919999999999" target="_blank" class="btn btn-wa">💬 Ask on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    © 2026 Prime Plots & Properties • Transparent Real Estate
+  </footer>
+
+</body>
+</html>
